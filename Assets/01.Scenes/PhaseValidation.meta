@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< Updated upstream:Assets/01.Scenes/PhaseValidation.meta
 guid: a79650d537894824398faeeab92a702f
+========
+guid: 0f5fba094fb1dff48bcf8c7bc10859e7
+>>>>>>>> Stashed changes:Assets/TutorialInfo/Scripts.meta
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}

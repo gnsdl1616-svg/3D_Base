@@ -14,7 +14,8 @@ namespace SystemicOverload.Interaction
         [SerializeField] private LayerMask interactMask = ~0;
         [SerializeField] private bool drawDebugRay = true;
 
-        private InputProvider inputProvider;
+        private InputProvider
+            inputProvider;
         private IInteractable currentTarget;
         private string lastPrompt;
 
